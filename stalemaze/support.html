@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Stalemaze Support</title>
+    <style>
+      :root {
+        --bg: #0b1120;
+        --surface: #141c30;
+        --text: #f1f5f9;
+        --muted: #8b97b0;
+        --accent: #5eead4;
+        --wall: #f1d59c;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font:
+          17px/1.6 system-ui,
+          -apple-system,
+          'Segoe UI',
+          Roboto,
+          sans-serif;
+      }
+      main {
+        max-width: 42rem;
+        margin: 0 auto;
+        padding: 2.5rem 1.25rem 4rem;
+      }
+      h1 {
+        font-size: 2rem;
+        line-height: 1.2;
+        margin: 0 0 0.25rem;
+      }
+      h2 {
+        font-size: 1.15rem;
+        color: var(--wall);
+        margin: 2.25rem 0 0.5rem;
+      }
+      p,
+      ul {
+        margin: 0 0 1rem;
+      }
+      ul {
+        padding-left: 1.25rem;
+      }
+      li {
+        margin-bottom: 0.4rem;
+      }
+      .updated {
+        color: var(--muted);
+        margin-bottom: 2rem;
+      }
+      .summary {
+        background: var(--surface);
+        border-left: 4px solid var(--accent);
+        border-radius: 12px;
+        padding: 1rem 1.25rem;
+      }
+      .summary p {
+        margin: 0;
+      }
+      a {
+        color: var(--accent);
+      }
+      code {
+        font-size: 0.9em;
+        color: var(--muted);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Stalemaze Support</h1>
+      <p class="updated">Help, questions and bug reports</p>
+
+      <div class="summary">
+        <p>
+          Need help, found a bug or have an idea? Email
+          <a href="mailto:mohamedalmahdi.tantaoui@gmail.com?subject=Stalemaze%20support">mohamedalmahdi.tantaoui@gmail.com</a>.
+          Please include your phone model, its system version and the level number if it is about a level.
+        </p>
+      </div>
+
+      <h2>How do I play?</h2>
+      <p>
+        Reach the exit before the hunter catches you. Each time you move (or wait), the hunter takes two
+        steps toward you, always following the same rules. Walls block both of you, so use them to leave
+        the hunter stuck in a dead end.
+      </p>
+
+      <h2>I'm stuck on a level</h2>
+      <p>
+        Tap the hint button. If you can no longer escape, the game tells you so for free. Otherwise the
+        hint guides you move by move through the hardest part of the level.
+      </p>
+
+      <h2>How do stars work?</h2>
+      <p>You earn more stars by finishing a level in fewer moves.</p>
+
+      <h2>Where is my progress saved?</h2>
+      <p>
+        Only on your device. There is no account, so uninstalling the app deletes your progress and it
+        does not carry over to another phone.
+      </p>
+
+      <h2>Privacy</h2>
+      <p>See the <a href="privacy.html">privacy policy</a>.</p>
+    </main>
+  </body>
+</html>
